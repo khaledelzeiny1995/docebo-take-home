@@ -1,0 +1,165 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: #f6f4f1;
+  color: #1c1917;
+}
+
+.page {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem 4rem;
+}
+
+h1 {
+  margin: 0.2rem 0 0.4rem;
+  letter-spacing: -0.02em;
+}
+
+.eyebrow {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.7rem;
+  font-weight: 650;
+  color: #c2410c;
+}
+
+.lede {
+  margin: 0 0 1.25rem;
+  color: #57534e;
+}
+
+.toolbar {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.learner-picker {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #57534e;
+}
+
+.learner-picker select {
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: #1c1917;
+  padding: 0.4rem 0.5rem;
+  border: 1px solid #d6cec4;
+  border-radius: 8px;
+  background: #fffcf8;
+}
+
+.button {
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 600;
+  padding: 0.45rem 0.9rem;
+  border: 1px solid #d6cec4;
+  border-radius: 8px;
+  background: #fffcf8;
+  color: #1c1917;
+  cursor: pointer;
+}
+
+.button:hover {
+  border-color: #c2410c;
+}
+
+.panel {
+  margin: 0;
+  padding: 1rem 1.1rem;
+  border: 1px dashed #d6cec4;
+  border-radius: 10px;
+  color: #57534e;
+}
+
+.panel p {
+  margin: 0;
+}
+
+.panel-error {
+  border-style: solid;
+  border-color: #fca5a5;
+  background: #fef2f2;
+  color: #7f1d1d;
+}
+
+.panel-error .button {
+  margin-top: 0.75rem;
+}
+
+.course-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.course {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  background: #fffcf8;
+  border: 1px solid #e7e0d8;
+  border-radius: 10px;
+  padding: 1rem 1.1rem;
+}
+
+.course-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.course-title {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 650;
+}
+
+.progress {
+  display: block;
+  height: 6px;
+  border-radius: 999px;
+  background: #ece6df;
+  overflow: hidden;
+}
+
+.progress-fill {
+  display: block;
+  height: 100%;
+  background: #c2410c;
+}
+
+.meta {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  color: #57534e;
+  font-size: 0.88rem;
+}
+
+.badge {
+  flex-shrink: 0;
+  font-size: 0.72rem;
+  font-weight: 650;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #a16207;
+  background: #fef3c7;
+  padding: 0.15rem 0.45rem;
+  border-radius: 999px;
+}
